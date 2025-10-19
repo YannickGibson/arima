@@ -1,0 +1,7 @@
+# tested with python 3.13.7
+matplotlib
+numpy
+pandas
+scikit-learn
+statsmodels
+tqdm
